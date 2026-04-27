@@ -1,0 +1,9 @@
+pandas 
+faker
+numpy
+scikit-learn
+matplotlib
+seaborn
+dbt-snowflake
+boto3
+snowflake-connector-python
